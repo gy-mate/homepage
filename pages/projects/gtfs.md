@@ -17,8 +17,12 @@ You can find the list of GTFS feeds that I maintain below.
 - [Pásztor ferry](/gtfs/gtfs_hu_pasztor-ferry.zip)
     - Available in [Transitous](https://github.com/public-transport/transitous/pull/2462) and MenetrendApp.
 
-
 ### Lake Balaton
 
 - [Tihany ferry](/gtfs/gtfs_hu_bahart-ferry.zip)
     - Available in [Transitous](https://github.com/public-transport/transitous/pull/2419) and MenetrendApp.
+
+### Other Cities
+
+- [Dombóvár](/gtfs/gtfs_hu_dombovar.zip)
+    - Available in [Transitous](https://github.com/public-transport/transitous/pull/2755) and MenetrendApp.
