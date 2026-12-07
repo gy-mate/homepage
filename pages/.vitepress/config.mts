@@ -45,6 +45,7 @@ export default defineConfig({
           items: [
             { text: 'Kalauz', link: '/projects/kalauz' },
             { text: 'GTFS Feeds', link: '/projects/gtfs' },
+            { text: 'Samu', link: '/projects/samu' },
           ]
         },
         {
