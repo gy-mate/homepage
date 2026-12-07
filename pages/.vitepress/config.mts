@@ -37,6 +37,7 @@ export default defineConfig({
             { text: 'MÁV', link: '/projects/mav' },
             { text: 'BKK', link: '/projects/bkk' },
             { text: 'Sociology BA Thesis', link: '/projects/sa' },
+            { text: 'VIK Wiki', link: '/projects/vikwiki' },
           ]
         },
         {
@@ -44,7 +45,6 @@ export default defineConfig({
           items: [
             { text: 'Kalauz', link: '/projects/kalauz' },
             { text: 'GTFS Feeds', link: '/projects/gtfs' },
-            { text: 'VIK Wiki', link: '/projects/vikwiki' },
           ]
         },
         {
